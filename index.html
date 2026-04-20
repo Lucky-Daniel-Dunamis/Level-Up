@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
+
+<!-- Modern Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Decorative animated background elements -->
+<div class="blob-wrapper">
+    <div class="blob shape1"></div>
+    <div class="blob shape2"></div>
+</div>
+
+<div class="container">
+    
+    <!-- Profile header area -->
+    <div class="profile-header">
+        <div class="image-wrapper">
+            <!-- Ensure img/Me.jpg exists, fallback will show alt -->
+            <img src="img/Me.jpg" alt="Dunamis Chukwuemeka Profile Photo" class="profile-img">
+            <div class="online-indicator"></div>
+        </div>
+        
+        <div class="title-wrapper">
+            <h1>Dunamis Chukwuemeka</h1>
+            <h2>Frontend Web Developer</h2>
+        </div>
+    </div>
+
+    <!-- Bio Section -->
+    <div class="bio">
+        <p class="bio-text" id="bioText">Hi, I’m a Front-End Web Developer who loves creating clean, intuitive interfaces that users actually enjoy. I build fast, responsive web experiences with React, Next.js, Tailwind CSS, and modern JavaScript. Obsessed with clean code, smooth animations, and turning complex ideas into simple, delightful ones. When I’m not coding, I’m exploring new UI trends and perfecting my homemade espresso.</p>
+        <button id="seeMoreBtn" class="see-more-btn">See More</button>
+    </div>
+
+    <!-- Navigation List styled as interactive dynamic items -->
+    <ul class="nav">
+        <li>
+            <a href="#" class="nav-item">
+                <span class="nav-text">About</span>
+                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+            </a>
+        </li>
+        <li>
+            <a href="#" class="nav-item">
+                <span class="nav-text">Projects</span>
+                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            </a>
+        </li>
+        <li>
+            <a href="#" class="nav-item">
+                <span class="nav-text">Contact</span>
+                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            </a>
+        </li>
+    </ul>
+
+</div>
+
+<script>
+    const bioText = document.getElementById('bioText');
+    const seeMoreBtn = document.getElementById('seeMoreBtn');
+
+    seeMoreBtn.addEventListener('click', () => {
+        bioText.classList.toggle('expanded');
+        if (bioText.classList.contains('expanded')) {
+            seeMoreBtn.textContent = 'See Less';
+        } else {
+            seeMoreBtn.textContent = 'See More';
+        }
+    });
+</script>
+
+</body>
+</html>
